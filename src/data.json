@@ -1,0 +1,75 @@
+
+[
+{
+    "id": 1,
+    "path_img": "/img/person1.jpg",
+    "name": "Darlene Robertson",
+    "occupation": "Product Designer"
+},
+{
+    "id": 2,
+    "path_img": "/img/person2.jpg",
+    "name": "Kristin Watson",
+    "occupation": "Graphic Designer"
+},
+{
+    "id": 3,
+    "path_img": "/img/person3.jpg",
+    "name": "Ronald Richards",
+    "occupation": "Networking Engineer"
+},
+{
+    "id": 4,
+    "path_img": "/img/person4.jpg",
+    "name": "Guy Hawkins",
+    "occupation": "Marketing Manager"
+},
+{
+    "id": 5,
+    "path_img": "/img/person5.jpg",
+    "name": "Annette Black",
+    "occupation": "Software Engineer"
+},
+{
+    "id": 6,
+    "path_img": "/img/person6.jpg",
+    "name": "Marvin McKinney",
+    "occupation": "President of Sales"
+},
+{
+    "id": 7,
+    "path_img": "/img/person7.jpg",
+    "name": "Wade Warren",
+    "occupation": "UI/UX Designer"
+},
+{
+    "id": 8,
+    "path_img": "/img/person8.jpg",
+    "name": "Theresa Webb",
+    "occupation": "Visual Designer"
+},
+{
+    "id": 9,
+    "path_img": "/img/person9.jpg",
+    "name": "Floyd Miles",
+    "occupation": "Project Manager"
+},
+{
+    "id": 10,
+    "path_img": "/img/person10.jpg",
+    "name": "Kathryn Murphy ",
+    "occupation": "Front End Developer"
+},
+{
+    "id": 11,
+    "path_img": "/img/person11.jpg",
+    "name": "Eleanor Pena",
+    "occupation": "Techical Support Specialist"
+},
+{
+    "id": 12,
+    "path_img": "/img/person12.jpg",
+    "name": "Arlene McCoy",
+    "occupation": "Product Designer"
+}
+]
